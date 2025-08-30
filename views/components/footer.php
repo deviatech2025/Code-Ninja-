@@ -1,0 +1,2 @@
+<div class="copyright"> &copy; Copyright <strong><span>Team Code Ninja</span></strong>. All Rights Reserved</div>
+         <div class="credits">Since <a href="https://freeetemplates.com/">2025</a></div>
